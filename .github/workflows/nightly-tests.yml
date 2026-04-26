@@ -1,0 +1,37 @@
+name: Nightly Regression Suite
+on:
+  schedule:
+    # This is "Cron" syntax for 2:00 AM UTC every day
+    - cron: "0 2 * * *"
+  workflow_dispatch: # Allows you to run it manually with a button click
+
+jobs:
+  playwright-tests:
+    timeout-minutes: 60
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Browsers
+        run: npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        run: npx playwright test
+        env:
+          # If your tests need a login, store credentials in GitHub Secrets
+          BASE_URL: https://pathstone.com/
+
+      - name: Upload Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nightly-report
+          path: playwright-report/
+          retention-days: 30

@@ -1,0 +1,205 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - alert [ref=e2]: Press Alt+1 for screen-reader mode, Alt+0 to cancel
+  - button "Use Website In a Screen-Reader Mode" [ref=e3]
+  - link "Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window" [ref=e4] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Skip Links":
+        - generic:
+          - link "Skip to Content":
+            - /url: "#acsbContent"
+            - text: Skip to Content
+            - generic:
+              - generic: ↵
+              - text: ENTER
+  - dialog [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e7]
+      - text: Simplify Text
+    - button [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+  - 'button "Open accessiBe: accessibility options, statement and help" [ref=e13] [cursor=pointer]':
+    - generic:
+      - img [ref=e14]
+      - img
+      - img
+  - dialog "Cookie Consent Banner" [ref=e17]:
+    - button "Close this dialog" [active] [ref=e18] [cursor=pointer]:
+      - img "Close this dialog" [ref=e19]
+    - generic [ref=e20]:
+      - generic [ref=e21]: "This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. To learn more, view the following link:"
+      - link "Privacy Policy" [ref=e22] [cursor=pointer]:
+        - /url: https://pathstone.com/privacy-policy
+  - banner:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - text:  
+        - button [ref=e26]:
+          - figure [ref=e27]:
+            - img [ref=e28]
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - navigation [ref=e31]:
+            - generic [ref=e32]:
+              - button "  Learn about us" [ref=e33]:
+                - generic [ref=e34]: 
+                - generic [ref=e35]: 
+                - generic [ref=e36]: Learn about us
+              - generic:
+                - link "Overview" [ref=e38] [cursor=pointer]:
+                  - /url: https://pathstone.com/about-us/
+                - link "Newsroom" [ref=e40] [cursor=pointer]:
+                  - /url: https://pathstone.com/about-us/newsroom/
+                - link "Careers" [ref=e42] [cursor=pointer]:
+                  - /url: https://pathstone.com/about-us/careers/
+                - link "Awards" [ref=e44] [cursor=pointer]:
+                  - /url: https://pathstone.com/about-us/awards/
+                - generic [ref=e45]:
+                  - link "Form ADV" [ref=e46] [cursor=pointer]:
+                    - /url: https://pathstone.com/form-adv
+                  - generic [ref=e47]: "|"
+                  - link "Form CRS" [ref=e48] [cursor=pointer]:
+                    - /url: https://pathstone.com/form-crs
+            - link "  Read insights" [ref=e50] [cursor=pointer]:
+              - /url: https://pathstone.com/insights/
+              - generic [ref=e51]: 
+              - generic [ref=e52]: 
+              - generic [ref=e53]: Read insights
+            - link "  Meet our people" [ref=e55] [cursor=pointer]:
+              - /url: https://pathstone.com/people/
+              - generic [ref=e56]: 
+              - generic [ref=e57]: 
+              - generic [ref=e58]: Meet our people
+            - link "  Locate an office" [ref=e60] [cursor=pointer]:
+              - /url: https://pathstone.com/offices/
+              - generic [ref=e61]: 
+              - generic [ref=e62]: 
+              - generic [ref=e63]: Locate an office
+            - link "  Attend an event" [ref=e65] [cursor=pointer]:
+              - /url: https://pathstone.com/events/
+              - generic [ref=e66]: 
+              - generic [ref=e67]: 
+              - generic [ref=e68]: Attend an event
+            - link "  Access client portal" [ref=e70] [cursor=pointer]:
+              - /url: https://pathstone.com/client-portal/
+              - generic [ref=e71]: 
+              - generic [ref=e72]: 
+              - generic [ref=e73]: Access client portal
+            - link " Start a conversation" [ref=e75] [cursor=pointer]:
+              - /url: https://pathstone.com/start-a-conversation/
+              - generic [ref=e76]: 
+              - generic [ref=e77]: Start a conversation
+          - search [ref=e79]:
+            - generic [ref=e80]:
+              - searchbox "Search our site" [ref=e81] [cursor=pointer]
+              - button "" [ref=e82] [cursor=pointer]
+        - generic [ref=e83]:
+          - generic [ref=e84]: Our Capabilities
+          - generic:  
+          - generic [ref=e85]:
+            - navigation [ref=e86]:
+              - link "Vision & values discovery" [ref=e88] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/vision-values-legacy-discovery/
+              - link "Strategic financial planning & modeling" [ref=e90] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/strategic-life-financial-planning/
+              - link "Investment strategy & management" [ref=e92] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/investment-strategy-oversight/
+              - link "Portfolio management & asset allocation" [ref=e94] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/portfolio-management-asset-allocation/
+              - link "Liquidity & cash flow planning" [ref=e96] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/liquidity-cash-flow-planning/
+              - link "Insurance, risk & cybersecurity" [ref=e98] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/insurance-risk-cyber-security/
+            - navigation:
+              - link "Tax strategy, reporting & compliance" [ref=e100] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/tax-strategy-reporting-compliance/
+              - link "Estate, trust & fiduciary planning" [ref=e102] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/estate-trust-fiduciary-planning/
+              - link "Trust administration & governance" [ref=e104] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/trust-administration-governance/
+              - link "Family governance & legacy planning" [ref=e106] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/family-governance-legacy-planning/
+              - link "Philanthropy & purpose-driven investing" [ref=e108] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/philanthropy-values-aligned-investing/
+              - link "Business & transaction advisory" [ref=e110] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/business-transaction-advisory/
+              - link "Life, lifestyle & property management" [ref=e112] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/life-lifestyle-property-management/
+              - link "Dissolution services" [ref=e114] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/dissolution-services/
+              - link "Personal CFO & financial operations" [ref=e116] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/personal-cfo-financial-operations/
+              - link "Health & global care planning" [ref=e118] [cursor=pointer]:
+                - /url: https://pathstone.com/capability/health-global-care-planning/
+          - link " View more" [ref=e120] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e121]: 
+            - generic [ref=e122]: View more
+  - generic [ref=e124]:
+    - heading "Welcome to Pathstone. 775+ team members.* Specialized expertise. $185B+ in aggregate assets.**" [level=2] [ref=e125]:
+      - text: Welcome to Pathstone.
+      - text: 775+ team members.*
+      - text: Specialized expertise.
+      - text: $185B+ in aggregate assets.**
+    - generic [ref=e126]:
+      - heading "CHOOSE THE SITE EXPERIENCE MOST RELEVANT TO YOU:" [level=5] [ref=e127]
+      - generic [ref=e128]:
+        - generic [ref=e129] [cursor=pointer]:
+          - figure [ref=e130]:
+            - img [ref=e131]
+          - generic [ref=e132]:
+            - heading "Individuals & Families" [level=3] [ref=e133]
+            - generic [ref=e134]: An individual or family navigating the complexity of significant, multigenerational wealth and seeking a trusted partner for stewardship, strategy, and legacy.
+        - generic [ref=e135] [cursor=pointer]:
+          - figure [ref=e136]:
+            - img [ref=e137]
+          - generic [ref=e138]:
+            - heading "Family Offices" [level=3] [ref=e139]
+            - generic [ref=e140]: A privately held company managing the financial, legal, and personal affairs of a wealthy family, providing tailored support with discretion and foresight.
+        - generic [ref=e141] [cursor=pointer]:
+          - figure [ref=e142]:
+            - img [ref=e143]
+          - generic [ref=e144]:
+            - heading "Institutions" [level=3] [ref=e145]
+            - generic [ref=e146]: A mission-driven foundation, endowment, or organization seeking strategic financial oversight, governance support, and long term impact.
+    - figure [ref=e151]
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - text: "*As of December 31, 2025, including affiliate firms. **Pathstone Family Office LLC ($125B) plus affiliate firms ($62B). As of December 31, 2025. Includes regulatory assets under management, assets under advisory, and assets under administration. Please see Pathstone's ADV on"
+        - link "adviserinfo.sec.gov" [ref=e154] [cursor=pointer]:
+          - /url: https://adviserinfo.sec.gov/
+        - text: for more information.
+      - generic [ref=e155]:
+        - link "Terms & Disclosures" [ref=e156] [cursor=pointer]:
+          - /url: https://pathstone.com/terms-disclosures/
+        - link "| General Inquiries" [ref=e157] [cursor=pointer]:
+          - /url: "#"
+        - link "| Privacy Policy" [ref=e158] [cursor=pointer]:
+          - /url: https://pathstone.com/privacy-policy/
+  - main [ref=e159]:
+    - generic [ref=e160]:
+      - text:   
+      - article [ref=e161]:
+        - generic [ref=e162]: Our Newsletter
+        - generic [ref=e163]:
+          - heading "Market updates, research, and Pathstone news." [level=2] [ref=e165]
+          - generic [ref=e166]:
+            - generic [ref=e167]: Our insights about the market, research, and news, delivered monthly.
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - generic [ref=e174]: First Name *
+                  - textbox "First Name *" [ref=e177]
+                - generic [ref=e178]:
+                  - generic [ref=e180]: Last Name *
+                  - textbox "Last Name *" [ref=e183]
+                - generic [ref=e184]:
+                  - generic [ref=e186]: Email Address *
+                  - textbox "Email Address *" [ref=e189]
+              - button "Sign up" [ref=e191] [cursor=pointer]
+  - text:       
+```
