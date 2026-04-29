@@ -2,7 +2,7 @@ name: Nightly Regression Suite
 on:
   schedule:
     # This is "Cron" syntax for 2:00 AM UTC every day
-    - cron: "*/5 * * * *"
+    - cron: "0 2 * * *"
   workflow_dispatch: # Allows you to run it manually with a button click
 
 jobs:
